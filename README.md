@@ -18,7 +18,7 @@ A lightweight and customizable **Rainmeter skin** that displays real-time system
 
 ## 🎨 Preview
 
-![Preview](https://via.placeholder.com/600x150/222/FFFFFF?text=WinMetrics+Real-time+System+Monitoring)
+![WinMetrics Screenshot](./screenshot.png)
 
 ---
 
